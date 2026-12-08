@@ -3992,12 +3992,12 @@ input, select, textarea {
 		-ms-flex-direction: column;
 		flex-direction: column;
 		width: calc(50% - 0.65em);
-		max-width: 22em;
+		max-width: calc(50% - 0.65em);
 		min-width: 16em;
-		-moz-flex-grow: 1;
-		-webkit-flex-grow: 1;
-		-ms-flex-grow: 1;
-		flex-grow: 1;
+		-moz-flex-grow: 0;
+		-webkit-flex-grow: 0;
+		-ms-flex-grow: 0;
+		flex-grow: 0;
 		background: rgba(212, 212, 255, 0.05);
 		border-radius: 0.65em;
 		overflow: hidden;
@@ -4076,6 +4076,123 @@ input, select, textarea {
 		.artifact-chip:nth-child(6n) .artifact-chip-image:after {
 			background-color: #87c5a4;
 		}
+
+		.artifact-chip.has-photo .artifact-chip-image:after,
+		.artifact-chip.has-photo:hover .artifact-chip-image:after {
+			background-color: transparent;
+			opacity: 0;
+		}
+
+/* Banner statement */
+
+	#banner.major.has-statement {
+		height: auto;
+		max-height: none;
+		min-height: 34em;
+		-moz-align-items: center;
+		-webkit-align-items: center;
+		-ms-align-items: center;
+		align-items: center;
+	}
+
+	#banner .hero-statement {
+		max-width: 46em;
+		margin: 0 0 1.75em 0;
+	}
+
+	#banner .hero-kicker {
+		font-size: 0.72em;
+		font-weight: 600;
+		letter-spacing: 0.22em;
+		line-height: 1.6;
+		text-transform: uppercase;
+		margin: 0 0 1.15em 0;
+		opacity: 0.8;
+	}
+
+	#banner .hero-statement h1 {
+		font-size: 2.85em;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+		line-height: 1.15;
+		margin: 0 0 0.7em 0;
+	}
+
+	#banner .hero-lead {
+		font-size: 1.15em;
+		font-weight: 300;
+		letter-spacing: 0;
+		line-height: 1.55;
+		text-transform: none;
+		margin: 0 0 0.9em 0;
+	}
+
+	#banner .hero-body {
+		font-size: 1em;
+		font-weight: 300;
+		letter-spacing: 0;
+		line-height: 1.65;
+		text-transform: none;
+		margin: 0 0 1.45em 0;
+		opacity: 0.92;
+	}
+
+	#banner .hero-rule {
+		display: block;
+		width: 100%;
+		height: 1px;
+		border: 0;
+		background: rgba(255, 255, 255, 0.35);
+		margin: 0 0 1.15em 0;
+	}
+
+	#banner .hero-values {
+		display: -moz-flex;
+		display: -webkit-flex;
+		display: -ms-flex;
+		display: flex;
+		-moz-flex-wrap: wrap;
+		-webkit-flex-wrap: wrap;
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+		-moz-align-items: center;
+		-webkit-align-items: center;
+		-ms-align-items: center;
+		align-items: center;
+		font-size: 0.95em;
+		font-weight: 300;
+		letter-spacing: 0.01em;
+		line-height: 1.6;
+		text-transform: none;
+		margin: 0;
+	}
+
+		#banner .hero-values span + span:before {
+			content: '·';
+			margin: 0 0.75em;
+			opacity: 0.65;
+		}
+
+	@media screen and (max-width: 736px) {
+
+		#banner.major.has-statement {
+			min-height: 0;
+		}
+
+		#banner .hero-statement h1 {
+			font-size: 1.9em;
+		}
+
+		#banner .hero-kicker {
+			font-size: 0.65em;
+			letter-spacing: 0.14em;
+		}
+
+		#banner .hero-lead {
+			font-size: 1.05em;
+		}
+
+	}
 
 	.artifact-chip-body {
 		display: block;
