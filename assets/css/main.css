@@ -4231,6 +4231,25 @@ input, select, textarea {
 			margin-top: 1.25em;
 		}
 
+	.module-figure {
+		margin: 0 0 1.5em 0;
+	}
+
+		.module-caption {
+			margin: 0.75em 0 0 0;
+			font-size: 0.92em;
+			line-height: 1.55;
+		}
+
+			.module-caption strong {
+				font-weight: 600;
+			}
+
+			.module-caption-source {
+				display: block;
+				margin-top: 0.35em;
+			}
+
 		@media screen and (max-width: 736px) {
 
 			.module-shot {
