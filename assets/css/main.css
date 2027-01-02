@@ -4226,6 +4226,11 @@ input, select, textarea {
 			border: solid 1px rgba(212, 212, 255, 0.2);
 		}
 
+		.module-shot + p,
+		.module-shot + h3 {
+			margin-top: 1.25em;
+		}
+
 		@media screen and (max-width: 736px) {
 
 			.module-shot {
@@ -4236,6 +4241,15 @@ input, select, textarea {
 				.module-shot img {
 					width: 48em;
 					max-width: none;
+				}
+
+			.module-shot.is-portrait {
+				overflow-x: visible;
+			}
+
+				.module-shot.is-portrait img {
+					width: 100%;
+					max-width: 100%;
 				}
 
 		}
